@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="ISLOMBEK STUDIOS">
+  <defs>
+    <radialGradient id="is-bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#0b1c2b"/><stop offset=".55" stop-color="#07090c"/><stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="is-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".22" stop-color="#d9dde2"/><stop offset=".48" stop-color="#8d949c"/>
+      <stop offset=".62" stop-color="#e9edf1"/><stop offset=".82" stop-color="#9aa1a9"/><stop offset="1" stop-color="#5d636a"/>
+    </linearGradient>
+    <linearGradient id="is-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3138"/><stop offset="1" stop-color="#0a0d10"/>
+    </linearGradient>
+    <linearGradient id="is-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00B7FF" stop-opacity=".95"/><stop offset=".5" stop-color="#00B7FF" stop-opacity=".12"/><stop offset="1" stop-color="#00B7FF" stop-opacity=".7"/>
+    </linearGradient>
+    <filter id="is-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/><feColorMatrix in="b" type="matrix" values="0 0 0 0 0  0 0 0 0 .72  0 0 0 0 1  0 0 0 .9 0"/>
+    </filter>
+    <filter id="is-soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <clipPath id="is-clip"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="url(#is-bg)"/>
+  <rect x="9.5" y="9.5" width="221" height="221" rx="50.5" fill="none" stroke="url(#is-rim)" stroke-width="2"/>
+  <g clip-path="url(#is-clip)">
+    <ellipse cx="120" cy="214" rx="86" ry="22" fill="#00B7FF" opacity=".16" filter="url(#is-glow)"/>
+  </g>
+  <!-- neon halo behind the monogram -->
+  <g filter="url(#is-glow)" opacity=".85" class="is-halo">
+    <rect x="62" y="58" width="26" height="124" rx="8" fill="#00B7FF"/>
+    <path d="M178 84c-4-17-19-26-38-26-22 0-37 11-37 28 0 16 13 23 37 29 24 6 38 13 38 31 0 18-16 30-39 30-22 0-38-9-42-28" fill="none" stroke="#00B7FF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 3D depth (extruded edge) -->
+  <g transform="translate(3.5 5)">
+    <rect x="62" y="58" width="26" height="124" rx="8" fill="url(#is-edge)"/>
+    <path d="M178 84c-4-17-19-26-38-26-22 0-37 11-37 28 0 16 13 23 37 29 24 6 38 13 38 31 0 18-16 30-39 30-22 0-38-9-42-28" fill="none" stroke="url(#is-edge)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- silver metal face -->
+  <rect x="62" y="58" width="26" height="124" rx="8" fill="url(#is-metal)"/>
+  <path d="M178 84c-4-17-19-26-38-26-22 0-37 11-37 28 0 16 13 23 37 29 24 6 38 13 38 31 0 18-16 30-39 30-22 0-38-9-42-28" fill="none" stroke="url(#is-metal)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- specular highlight + inner bevel -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" filter="url(#is-soft)" opacity=".85">
+    <path d="M70 70V170" stroke-width="3"/>
+    <path d="M172 82c-4-12-16-19-32-19-18 0-30 8-30 21 0 12 11 18 32 23" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#00B7FF" stroke-linecap="round" opacity=".55" class="is-shine">
+    <path d="M86 66V176" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+[Unit]
+Description=ISLOMBEK STUDIOS API (FastAPI)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=islombek
+Group=islombek
+WorkingDirectory=/opt/islombek-studios/backend
+ExecStart=/opt/islombek-studios/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=3
+# One worker on purpose: rate limiter and broadcast state live in process memory.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/islombek-studios/bot/data /opt/islombek-studios/bot/logs
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

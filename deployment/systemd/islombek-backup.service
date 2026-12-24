@@ -1,0 +1,8 @@
+[Unit]
+Description=ISLOMBEK STUDIOS database backup
+
+[Service]
+Type=oneshot
+User=islombek
+WorkingDirectory=/opt/islombek-studios/backend
+ExecStart=/opt/islombek-studios/.venv/bin/python -m app.backup
