@@ -1,21 +1,11 @@
-
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  plugins: [tailwindcss(), react()],
-  server: {
-    host: '0.0.0.0',
-    port: 5173,
+  plugins: [react()],
+  preview: {
     allowedHosts: [
-      'leverage-degree-dining.ngrok-free.dev'
-    ],
-    proxy: {
-      '/api': {
-        target: 'http://127.0.0.1:8000',
-        changeOrigin: true
-      }
-    }
+      'cinemabot-production.up.railway.app'
+    ]
   }
 })
